@@ -1,0 +1,6 @@
+@article{gao2026reinforcement,
+  title={Reinforcement Learning from Real-Robot Interaction without High-Quality State Estimates},
+  author={Gao, Ryan and Anilkumar, Ashvin and Corrado, Nicholas and Cong, William and Hanna, Josiah},
+  journal={arXiv preprint arXiv:2610.14042},
+  year={2026}
+}
