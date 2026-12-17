@@ -6,9 +6,9 @@
     <meta name="author" content="Nicholas E. Corrado">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta property="og:title" content="Nicholas E. Corrado">
-	<meta property="og:description" content="PhD student, University of Wisconsin-Madison">
+	<meta property="og:description" content="Member of Technical Staff, DatologyAI">
 <!--    <meta property="og:image" content="https://nicholascorrado.github.io/images/me.jpg">-->
-    <meta property="og:image" content="images/me_iclr2024_2.jpeg">
+    <meta property="og:image" content="https://nicholascorrado.github.io/images/me_iclr2024_2.jpg">
 	<meta property="og:url" content="https://nicholascorrado.github.io/">
 <!--	<meta name="twitter:card" content="summary_large_image">-->
 <!--    <link rel="apple-touch-icon" href="files/ucsd-logo.png">-->
@@ -40,7 +40,7 @@
                 <h1>Nicholas E. Corrado</h1>
             </div>
             <div class="header-subtitle">
-                Ph.D. student, University of Wisconsin-Madison
+                Member of Technical Staff, <a href="https://www.datologyai.com">DatologyAI</a>
             </div>
             <div class="header-links">
                 <a class="btn" href="mailto:ncorrado@wisc.edu">Email</a> /
@@ -74,16 +74,15 @@
         To answer these questions, I developed adaptive data collection and data mixing algorithms with applications to LLM alignment, robotics, and multi-agent learning.
       </p>
 
-  I received my Ph.D.  <a href="https://www.wisc.edu">University of Wisconsin-Madison</a>, advised by <a href="https://pages.cs.wisc.edu/~jphanna/">Josiah Hanna</a>.
-  My research focuses on improving the data efficiency of reinforcement learning (RL) algorithms by designing better data collection strategies.
-  Since RL algorithms typically require an impractical amount of interaction with a task to perform well, my work asks: <em>What data should we collect to learn as efficiently as possible?</em> and <em>How do we efficiently collect such data?</em>
-  Towards this end, I primarily work on adaptive data collection and data mixing algorithms with applications to LLM alignment, robotics, and multi-agent learning.
-        </p>
+<!--  I received my Ph.D.  <a href="https://www.wisc.edu">University of Wisconsin-Madison</a>, advised by <a href="https://pages.cs.wisc.edu/~jphanna/">Josiah Hanna</a>.-->
+<!--  My research focuses on improving the data efficiency of reinforcement learning (RL) algorithms by designing better data collection strategies.-->
+<!--  Since RL algorithms typically require an impractical amount of interaction with a task to perform well, my work asks: <em>What data should we collect to learn as efficiently as possible?</em> and <em>How do we efficiently collect such data?</em>-->
+<!--  Towards this end, I primarily work on adaptive data collection and data mixing algorithms with applications to LLM alignment, robotics, and multi-agent learning.-->
+<!--        </p>-->
 <!--  <ol>-->
 <!--    <li>Adaptive sampling algorithms for on-policy policy gradient methods</li>-->
 <!--    <li>Synthetic data generation for off-policy and offline RL</li>-->
 <!--  </ol>-->
-</p>
         <p>
             Previously, I was a research intern with <a href="https://spectrum.ieee.org/amazon-rufus"> Amazon's Rufus team </a> (working on multi-objective alignment for LLMs) and <a href="https://www.sandia.gov">Sandia National Laboratories</a> (working on RL for power grid management).
             During the first year of my PhD, I worked in databases with <a href="https://jigneshpatel.org">Jignesh Patel</a>.
@@ -109,7 +108,7 @@
         <li>
         <span class="news-date">July 2026</span>
         <span>
-            <a class="news-highlight" href="https://arxiv.org/abs/2506.17124">
+            <a class="news-highlight" href="https://arxiv.org/abs/2605.14350">
                 &#127942; "Distributionally Robust Multi-Task Reinforcement Learning via Adaptive Task Sampling"
             </a>
             received a <em>Best Paper Award</em> at Automated RL Workshop @ RLC 2026 (Oral)!
@@ -222,16 +221,28 @@
     <div>
         <h2 class="noselect">Publications and Preprints</h2>
                         <div class="publication row clearfix">
-            <div class="row-media" style="background-image: url(images/icra.gif);"></div>
+            <div class="row-media" style="background-image: url(images/icra_small.gif);"></div>
             <div class="row-text">
                 <a class="publication-title bold" href="https://arxiv.org/abs/2610.14042">Reinforcement Learning from Real-Robot Interaction without High-Quality State Estimates</a><br/>
                 Ryan Gao, Ashvin Anilkumar, <span class="bold">Nicholas E. Corrado</span>, William Cong, Josiah P. Hanna<br/>
-                <span class="italic"> Under Review, 2026</span><br/>
+                <span class="italic"> Under Review, 2027</span><br/>
 <!--                <a class="btn" href="files/maprops.pdf">pdf (arXiv and bibtex coming soon!)</a>-->
 <!--                Also in <span class="italic"><a href="https://sites.google.com/view/findingtheframe/home">Finding the Frame Workshop @ RLC</a>, 2025</span> <b>(Oral)</b><br/>-->
                 <a class="btn" href="https://arxiv.org/abs/2610.14042">arXiv </a> / <a class="btn" href="bibtex/gao2026.txt">bibtex</a>
-<!--                / <a class="btn" href="bibtex/corrado2025maprops.txt">bibtex</a>-->
-<!--                <p>-->
+                <p><span class="bold">TLDR:</span>
+                Robots learning from their own physical experience must estimate the state of the world from on-board sensing, and errors in those estimates can corrupt both the policy's input and its reward.
+                We introduce an RL algorithm that learns a recurrent state representation to handle this partial observability, enabling a bipedal robot to learn to score soccer goals after 30 minutes of real-world interaction.
+                </p>
+            </div>
+        </div>
+        <div class="publication row clearfix">
+            <!-- TODO: add a thumbnail, e.g. style="background-image: url(images/thinking_fast.png);" -->
+            <div class="row-media"></div>
+            <div class="row-text">
+                <a class="publication-title bold" href="https://openreview.net/forum?id=Y6qHdsEvAu">Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints</a><br/>
+                Devesh Maheshwari, <span class="bold">Nicholas E. Corrado</span>, Josiah P. Hanna<br/>
+                <span class="italic">International Conference on Learning Representations (<a href="https://iclr.cc">ICLR</a>), 2027</span><br/>
+                <a class="btn" href="https://openreview.net/forum?id=Y6qHdsEvAu">OpenReview</a>
 <!--                <p><span class="bold">TLDR:</span>-->
 <!--                </p>-->
             </div>
