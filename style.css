@@ -31,12 +31,13 @@ p {line-height: 1.6;}
 .bulletpoints {line-height: 1.5em;}
 .row {box-sizing: border-box;}
 .row-media {box-sizing: border-box; flex: 0 0 184px; height: 104px; margin-top: 4px; background-color: #fff; background-position: center; background-size: contain; background-repeat: no-repeat; border: 1px solid #e1e6ea; border-radius: 8px;}
-.row-media:not([style]) {background: none; border-color: transparent;} /* paper with no thumbnail yet */
+.row-media:not([style]) {background-color: #eef2f5;} /* blank placeholder for a paper with no thumbnail yet */
 .row-text {flex: 1; min-width: 0; line-height: 1.6;}
 .row-text span {line-height: inherit;}
 .clearfix {content: ""; clear: both; display: table;}
 .publication {display: flex; align-items: flex-start; gap: 20px; margin-bottom: 36px;}
 .publication.row::after {display: none;}
+.publication .btn.tldr-toggle {display: none;} /* phones only, see below */
 .pub-head {font-size: 15px; text-wrap: pretty;} /* sized so most titles and author lists fit on one line */
 .publication-title {display: block; font-size: 16px; text-wrap: balance;} /* long titles split evenly, no leftover words */
 .publication-title + br {display: none;}
@@ -63,16 +64,21 @@ p {line-height: 1.6;}
     .header-links .btn {display: inline-block; padding: 6px 1px;}
 
     /* row 1: thumbnail + title/authors; row 2: TLDR. Both rows span the full width. */
-    .publication {display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 12px; margin-bottom: 32px;}
+    .publication {display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0 12px; margin-bottom: 26px;}
     .row-text {display: contents;}
     .row-text > p {grid-column: 1 / -1; font-size: 14px; line-height: 1.5;}
     .row-text > p.thanks {font-size: 13px;}
     .row-media {width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 6px;}
-    .row-media:not([style]) {display: none;}
-    .row-media:not([style]) + .row-text .pub-head {grid-column: 1 / -1;}
     .pub-head {font-size: 14px; line-height: 1.45; text-wrap: wrap;}
     .publication-title {font-size: 15px; line-height: 1.35; margin-bottom: 3px; text-wrap: wrap;} /* fill the line so it is as wide as the TLDR */
     .publication .btn {padding: 4px 12px; font-size: 13px;}
+
+    /* TLDRs are collapsed on phones; the script at the end of index.html adds the button */
+    .publication .btn.tldr-toggle {display: inline-block; font-family: inherit; line-height: inherit; color: #0E7EBD; cursor: pointer; -webkit-appearance: none; appearance: none;}
+    .tldr-toggle::after {content: " \25BE";}
+    .publication.open .tldr-toggle::after {content: " \25B4";}
+    .publication.open .tldr-toggle {background-color: #e3f0f8;}
+    .publication.has-tldr:not(.open) .row-text > p {display: none;}
 }
 
 .center {
