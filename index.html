@@ -230,8 +230,8 @@
 <!--                Also in <span class="italic"><a href="https://sites.google.com/view/findingtheframe/home">Finding the Frame Workshop @ RLC</a>, 2025</span> <b>(Oral)</b><br/>-->
                 <a class="btn" href="https://arxiv.org/abs/2610.14042">arXiv </a> / <a class="btn" href="bibtex/gao2026.txt">bibtex</a>
                 <p><span class="bold">TLDR:</span>
-                Robots learning from their own physical experience must estimate the state of the world from on-board sensing, and errors in those estimates can corrupt both the policy's input and its reward.
-                We introduce an RL algorithm that learns a recurrent state representation to handle this partial observability, enabling a bipedal robot to learn to score soccer goals after 30 minutes of real-world interaction.
+                We train a bipedal robot to score soccer goals using only on-board sensing with just 30 minutes of real-world practice!
+                To handle noisy state estimates that can corrupt both the policy's input and its reward, we learn a recurrent world model that corrects its latent state only when the robot sees the ball, and find that the robot reaches 100% success where a standard feed-forward policy never scores.
                 </p>
             </div>
         </div>
